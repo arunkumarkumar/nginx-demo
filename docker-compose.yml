@@ -1,0 +1,12 @@
+version: "3.9"
+
+services:
+  nginx-demo:
+    build: .
+    container_name: nginx-demo
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+    # Mount html/ for live-reload during development:
+    # volumes:
+    #   - ./html:/usr/share/nginx/html:ro
